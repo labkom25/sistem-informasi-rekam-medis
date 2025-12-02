@@ -1,0 +1,35 @@
+#sidebar-wrapper {
+    background-color: aquamarine;
+    padding: 20px; /* Memberikan jarak di sekitar isi sidebar */
+    height: 100vh; /* Sidebar memiliki tinggi penuh */
+    box-sizing: border-box; /* Termasuk padding dalam ukuran elemen */
+}
+
+.sidebar-nav {
+    list-style: none; /* Menghilangkan bullet pada daftar */
+    padding: 0; /* Menghilangkan padding default */
+    margin: 0; /* Menghilangkan margin default */
+}
+
+.sidebar-brand {
+    text-align: center; /* Memastikan logo berada di tengah */
+    margin-bottom: 20px; /* Jarak antara logo dan elemen berikutnya */
+}
+
+.sidebar-brand img {
+    max-width: 100%; /* Menyesuaikan ukuran gambar */
+    height: auto;
+    margin-bottom: 10px; /* Memberikan jarak di bawah logo */
+}
+
+.sidebar-nav li a {
+    display: block; /* Membuat elemen a memenuhi lebar li */
+    padding: 10px 15px; /* Memberikan jarak di dalam elemen */
+    color: black;
+    text-decoration: none; /* Menghapus garis bawah */
+    font-weight: bold;
+}
+
+.sidebar-nav li a:hover {
+    background-color: rgba(0, 0, 0, 0.1); /* Memberikan efek hover */
+}
